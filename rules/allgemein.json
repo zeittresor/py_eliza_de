@@ -1,0 +1,29 @@
+{
+  "topic": "allgemein",
+  "patterns": [
+    {
+      "pattern": "^(hallo|hi|hey|servus|moin)\\b",
+      "responses": [
+        "Hallo! Wie kann ich dir helfen?",
+        "Hi! Womit möchtest du anfangen?",
+        "Guten Tag! Was liegt an?"
+      ]
+    },
+    {
+      "pattern": "\\b(danke|thx|vielen dank)\\b",
+      "responses": [
+        "Gern geschehen!",
+        "Sehr gerne.",
+        "Kein Problem – jederzeit."
+      ]
+    },
+    {
+      "pattern": ".*",
+      "responses": [
+        "Erzähl mir kurz, worum es dir geht.",
+        "Was wäre dein Ziel in ein, zwei Sätzen?",
+        "Was ist der nächste kleine Schritt?"
+      ]
+    }
+  ]
+}

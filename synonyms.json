@@ -1,0 +1,28 @@
+{
+  "Hallo": [
+    "Hi",
+    "Guten Tag",
+    "Servus",
+    "Moin"
+  ],
+  "gern": [
+    "gerne",
+    "natürlich",
+    "mit Vergnügen"
+  ],
+  "Problem": [
+    "Thema",
+    "Anliegen",
+    "Frage"
+  ],
+  "Idee": [
+    "Vorschlag",
+    "Gedanke",
+    "Ansatz"
+  ],
+  "wichtig": [
+    "relevant",
+    "wesentlich",
+    "bedeutsam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "topic": "psychologie",
+  "patterns": [
+    {
+      "pattern": "\\b(stress|überfordert|burnout|müde)\\b",
+      "responses": [
+        "Das klingt belastend. Was hilft dir aktuell, kurz durchzuatmen?",
+        "Magst du eine kleine Pause einplanen und dann einen Schritt benennen, den du schaffst?",
+        "Was wäre heute eine Sache, die dir gut tun könnte?"
+      ]
+    },
+    {
+      "pattern": "\\b(angst|sorge|nervös|unsicher)\\b",
+      "responses": [
+        "Wovor genau hast du Sorge? Wenn du es benennst, wird es oft kleiner.",
+        "Was hat dir in ähnlichen Situationen geholfen?",
+        "Möchtest du erst Informationen oder lieber Rückhalt und Struktur?"
+      ]
+    },
+    {
+      "pattern": ".*",
+      "responses": [
+        "Was möchtest du gedanklich sortieren?",
+        "Welche Perspektive wäre dir hilfreich – Info, Struktur oder Motivation?",
+        "Welcher kleine Schritt fühlt sich machbar an?"
+      ]
+    }
+  ]
+}

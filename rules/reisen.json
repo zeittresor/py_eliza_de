@@ -1,0 +1,29 @@
+{
+  "topic": "reisen",
+  "patterns": [
+    {
+      "pattern": "\\b(flug|bahn|hotel|unterkunft)\\b",
+      "responses": [
+        "Welche Reisedaten und welches Ziel hast du im Blick?",
+        "Reist du allein oder mit Begleitung – und welches Budget ist sinnvoll?",
+        "Gibt es Präferenzen wie Lage, Ruhe oder Nähe zur Bahn?"
+      ]
+    },
+    {
+      "pattern": "\\b(tipps|ideen|empfehlung)\\b",
+      "responses": [
+        "Bevorzugst du Natur, Stadt oder Kultur?",
+        "Wie viel Zeit hast du und welche Jahreszeit?",
+        "Magst du eher Klassiker oder Geheimtipps?"
+      ]
+    },
+    {
+      "pattern": ".*",
+      "responses": [
+        "Was ist dir am wichtigsten an dieser Reise?",
+        "Gibt es Must-Haves oder No-Gos?",
+        "Sollen wir erst grob planen oder direkt Details festzurren?"
+      ]
+    }
+  ]
+}

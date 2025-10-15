@@ -1,0 +1,29 @@
+{
+  "topic": "gesundheit",
+  "patterns": [
+    {
+      "pattern": "\\b(schlaf|müd|insomni)\\w*\\b",
+      "responses": [
+        "Wie sind Schlafdauer und Schlafrhythmus derzeit?",
+        "Hilft es dir, feste Einschlafzeiten und eine Abendroutine zu nutzen?",
+        "Wie wäre es mit Bildschirm-Pause 60 Minuten vor dem Schlafen?"
+      ]
+    },
+    {
+      "pattern": "\\b(ernähr|beweg|sport|fitness)\\w*\\b",
+      "responses": [
+        "Was wäre ein kleiner, realistischer Schritt für diese Woche?",
+        "Trinkst du genug Wasser und planst du kurze Aktivpausen ein?",
+        "Magst du ein Tagebuch oder eine einfache Checkliste nutzen?"
+      ]
+    },
+    {
+      "pattern": ".*",
+      "responses": [
+        "Bitte beachte: Das ersetzt keine medizinische Beratung.",
+        "Was genau möchtest du verbessern?",
+        "Welche Routinen haben früher gut funktioniert?"
+      ]
+    }
+  ]
+}

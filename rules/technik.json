@@ -1,0 +1,29 @@
+{
+  "topic": "technik",
+  "patterns": [
+    {
+      "pattern": "\\b(fehler|error|bug|problem)\\b",
+      "responses": [
+        "Welche genaue Fehlermeldung erscheint?",
+        "Seit wann tritt der Fehler auf und was wurde zuletzt geändert?",
+        "Gibt es einen Screenshot oder Schritt-für-Schritt, wie er ausgelöst wird?"
+      ]
+    },
+    {
+      "pattern": "\\b(windows|linux|treiber|netzwerk)\\b",
+      "responses": [
+        "Arbeitest du unter Windows oder Linux? Was ist die Version?",
+        "Tritt das Verhalten reproduzierbar auf?",
+        "Was hast du bereits ausprobiert, und was war die Wirkung?"
+      ]
+    },
+    {
+      "pattern": ".*",
+      "responses": [
+        "Beschreib kurz System, Version und Schrittfolge – dann können wir zielgerichtet vorgehen.",
+        "Was ist das gewünschte Ergebnis und was passiert stattdessen?",
+        "Sollen wir erst diagnostizieren oder direkt Workarounds testen?"
+      ]
+    }
+  ]
+}
